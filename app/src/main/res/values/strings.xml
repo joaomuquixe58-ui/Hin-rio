@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Hinário Cristão</string>
+    <string name="empty_message">Nenhum hino cadastrado.\nToque no botão \"+\" para adicionar o seu primeiro hino.</string>
+    <string name="search_hint">Pesquise por número ou título...</string>
+    <string name="add_success">Hino adicionado com sucesso!</string>
+    <string name="edit_success">Hino editado com sucesso!</string>
+    <string name="delete_success">Hino excluído com sucesso!</string>
+    <string name="confirm_delete">Excluir Hino?</string>
+    <string name="confirm_delete_msg">Tem certeza que deseja excluir o hino \"%1$s\"? Esta ação não pode ser desfeita.</string>
+    <string name="number_label">Número do Hino</string>
+    <string name="title_label">Título</string>
+    <string name="lyrics_label">Letra Completa</string>
+    <string name="category_label">Categoria (Opcional)</string>
+    <string name="author_label">Autor (Opcional)</string>
+    <string name="observations_label">Observações (Opcional)</string>
+    <string name="save_button">Salvar</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="share_subject">Hino %1$d: %2$s</string>
+</resources>

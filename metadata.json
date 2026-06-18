@@ -1,0 +1,6 @@
+{
+  "name": "Hinário Cristão",
+  "description": "Um aplicativo móvel de Hinário Cristão moderno, elegante e profissional em português para gestão e leitura offline de hinos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
